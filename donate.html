@@ -1,0 +1,11 @@
+---
+title: Donate
+permalink: /donate
+---
+<h1>Practice generosity</h1>
+<div class="prose">
+<p class="lead">Our fellowship is sustained by voluntary generosity, known in Buddhist practice as dana.</p>
+<p>There is no fee to attend a meeting. Contributions help cover the group's shared expenses.</p>
+{% assign donate = site.data.services.donation_url %}
+{% if donate and donate != '' %}<a class="button" href="{{ donate | escape }}">Donate via PayPal</a>{% else %}<a class="button" href="mailto:{{ site.email }}?subject=Donation%20information">Ask about donating</a>{% endif %}
+</div>

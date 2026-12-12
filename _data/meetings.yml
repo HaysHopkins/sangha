@@ -1,0 +1,15 @@
+- day: Sunday
+  time: "6:00–7:00 PM"
+  format: In person
+  venue: Clifton Unitarian Universalist Church
+  address: "2231 Payne St., Louisville, KY 40206"
+- day: Tuesday
+  time: "7:00–8:00 PM"
+  format: In person
+  venue: Drepung Gomang Center for Engaging Compassion
+  address: "411 N Hubbards Ln., Louisville, KY 40207"
+- day: Thursday
+  time: "6:00–7:30 PM"
+  format: Online · Zoom
+  venue: Inquiry Group
+  description: Read and discuss selected Buddhist literature together. Email us for participation details.

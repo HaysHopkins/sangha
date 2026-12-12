@@ -1,0 +1,22 @@
+---
+title: Meetings
+permalink: /meetings
+---
+<p class="eyebrow">Weekly gatherings</p>
+<h1>Meetings</h1>
+<p class="lead">Join us for meditation, readings and discussion. Meetings are open to anyone interested in a Buddhist approach to addiction recovery.</p>
+<h2>Weekly schedule</h2>
+<p>All times are local Eastern time.</p>
+<div class="grid">
+{% for meeting in site.data.meetings %}
+<article class="card">
+  <p class="eyebrow">{{ meeting.format }}</p>
+  <h3>{{ meeting.day }}</h3>
+  <p><strong>{{ meeting.time }}</strong></p>
+  <p>{{ meeting.venue }}{% if meeting.address %}<br>{{ meeting.address }}{% endif %}</p>
+  {% if meeting.address %}<a href="https://www.google.com/maps/search/?api=1&amp;query={{ meeting.address | url_encode }}">Directions</a>{% endif %}
+  {% if meeting.description %}<p>{{ meeting.description }}</p><a href="mailto:{{ site.email }}?subject=Inquiry%20Group">Ask about joining</a>{% endif %}
+</article>
+{% endfor %}
+</div>
+<p class="note">New to the group? No prior Buddhist or meditation experience is necessary. Email us if you have questions about attending.</p>

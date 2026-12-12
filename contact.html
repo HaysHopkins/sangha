@@ -1,0 +1,14 @@
+---
+title: Contact
+permalink: /contact
+---
+<h1>Contact</h1>
+<div class="prose">
+<p class="lead">Questions about meetings, recovery practice or the fellowship? Get in touch.</p>
+<h2>Email</h2>
+<p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+<h2>Join our mailing list</h2>
+<p>Receive updates about the group, meetings and retreats. We respect your anonymity and confidentiality.</p>
+{% assign signup = site.data.services.mailing_list_url %}
+{% if signup and signup != '' %}<a class="button" href="{{ signup | escape }}">Subscribe</a>{% else %}<a class="button" href="mailto:{{ site.email }}?subject=Mailing%20list%20request">Request to join by email</a>{% endif %}
+</div>

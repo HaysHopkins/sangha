@@ -5,12 +5,7 @@ baseurl: "/sangha"
 email: LouisvilleRecoverySangha@gmail.com
 timezone: America/Kentucky/Louisville
 markdown: kramdown
-plugins: []
-exclude:
-  - README.md
-  - Gemfile
-  - Gemfile.lock
-  - vendor
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
 defaults:
   - scope:
       path: ""

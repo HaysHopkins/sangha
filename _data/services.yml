@@ -1,0 +1,3 @@
+# Set these to verified URLs before launching. Blank values use email fallbacks.
+donation_url: ""
+mailing_list_url: ""
